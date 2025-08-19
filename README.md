@@ -1,7 +1,7 @@
 # 🕒 Analog Clock
 
 A simple **Analog Clock** built with **HTML, CSS, and JavaScript**.  
-It shows the current time with moving hour, minute, and second hands.
+It shows the current time with moving hour, minute, and second Pins.
 
 ---
 
